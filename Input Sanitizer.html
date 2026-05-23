@@ -1,0 +1,36 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>input Sanitizer</title>
+  </head>
+  <body>
+    
+    <script>
+      
+      const rawInput = {
+        name: '  John   ',
+        age: 30,
+        email:' JOHNXYZ@GMAIL.COM ',
+        Phone:''
+
+      };
+     
+      
+      function sanitizeRawInput (){
+        rawInput.name = rawInput.name.trim();
+        rawInput.email = rawInput.email.trim().toLowerCase(); 
+        rawInput.age 
+        if (rawInput.Phone === ''){
+          rawInput.Phone = 'N/A';
+        }
+      }
+      console.log('Before sanitization:', rawInput);
+      sanitizeRawInput();
+      console.log('After sanitization:', rawInput);
+      
+    </script>
+
+  </body>
+  </html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Mode Toggle</title>
+</head>
+<body>
+  
+<script>
+ 
+const storage = {};
+
+
+function loadTheme() {
+  return storage.theme || "light";
+}
+function setTheme(newTheme) {
+  storage.theme = newTheme;
+}
+function toggleTheme() {
+  if (currentTheme === "light") {
+    currentTheme = "dark";
+  } else {
+    currentTheme = "light";
+  }
+  setTheme(currentTheme);
+}
+let currentTheme = loadTheme();
+console.log("Initial state:", currentTheme); 
+toggleTheme();
+console.log("After toggle:", currentTheme);
+console.log("Saved in storage:", storage);  
+
+let reloadedTheme = loadTheme();
+console.log("Reloaded app state:", reloadedTheme);
+
+</script>
+
+
+</body>
+</html>

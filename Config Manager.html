@@ -1,0 +1,35 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Config Manager</title>
+  </head>
+  <body>
+    
+
+    <script>
+    const config = {
+        apiUrl: 'https://api.example.com',
+        MAX_RETRIES: 5,
+        APP_NAME: 'MyApp',
+    };
+
+    let runtimeState = {
+        currentTheme: 'light',
+        isDebugMode: false
+    };
+    function  Resetstatus(){
+    runtimeState
+     console.log('App state reset completed');
+    };
+  
+    console.log('Initial state:', runtimeState.currentTheme);
+    runtimeState.currentTheme = 'dark';
+    runtimeState.isDebugMode = true;
+    console.log('Updated state:', runtimeState);
+     Resetstatus();
+     console.log('State after reset:', runtimeState);
+    </script>
+  </body>
+  </html>
